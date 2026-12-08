@@ -2,8 +2,6 @@
 
 > 洛雪音乐播放源集合，持续维护中
 
-[![源检测](https://github.com/liuyunss/LX-source/actions/workflows/check-sources.yml/badge.svg)](https://github.com/liuyunss/LX-source/actions/workflows/check-sources.yml)
-
 ---
 
 ### 📥 软件下载
